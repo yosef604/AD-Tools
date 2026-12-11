@@ -13,12 +13,4 @@ Key details:
     Rejects LOGIN and unsupported commands.
     Includes detailed debug logging and handles disconnects, TLS errors, cancellation, and backend failures.
 
-The server can be configured with command-line options or environment variables:
 
-    imap_relay.py --host 0.0.0.0 --port 143 \
-      --relay-host 127.0.0.1 --relay-port 6666 \
-      --cert server.crt --key server.key --log-level INFO
-
-Equivalent environment variables: `IMAP_HOST`, `IMAP_PORT`, `AUTH_RELAY_HOST`,
-`AUTH_RELAY_PORT`, `TLS_CERT_FILE`, `TLS_KEY_FILE`, `LOG_LEVEL`,
-`AUTH_RELAY_CONNECT_TIMEOUT`, and `AUTH_RELAY_READ_TIMEOUT`.
